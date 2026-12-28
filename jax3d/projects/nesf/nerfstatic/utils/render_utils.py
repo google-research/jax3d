@@ -79,7 +79,7 @@ def dataset_split(split: str) -> Tuple[str, bool]:
     return "test", False
   elif split == "eval_novel_train":
     return "train", True
-  elif split == "eval_train":
+  elif split == "eval_novel_test":
     return "test", True
   raise NotImplementedError(split)
 
